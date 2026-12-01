@@ -9,7 +9,7 @@ A one-line pitch for the Solana network, written for someone who has never used 
 ## Why this line works
 
 - It highlights a real Solana network capability: sending money across borders for near-zero network fees.
-- A penny and a fraction of a cent put the fee in terms anyone can picture.
+- The surprise is that you can send one cent across an ocean and pay less than one cent in network fees.
 - At 89 characters, it's short enough to repeat to a friend.
 - Everyday words like “penny” and “ocean” make the network's usefulness clear to someone new to crypto.
 
